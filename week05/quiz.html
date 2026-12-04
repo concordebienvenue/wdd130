@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A short online quiz about HTML and CSS for WDD 130.">
+  <meta name="author" content="TUYISHIMIRE Bienvenue Concorde">
+  <title>HTML &amp; CSS Quiz | WDD 130</title>
+  <link rel="stylesheet" href="styles/quiz.css">
+</head>
+
+<body>
+  <main>
+    <h1>HTML &amp; CSS Quiz</h1>
+    <p class="intro">Answer each question below, then select <strong>Submit Quiz</strong>.</p>
+
+    <form action="#" method="get">
+
+      <label for="q1">1. What does HTML stand for?</label>
+      <input type="text" name="q1" id="q1" placeholder="Fill in the blank" required>
+
+      <label for="q2">2. In your own words, explain the difference between a class selector and an id selector in CSS.</label>
+      <textarea name="q2" id="q2" rows="5" placeholder="Short answer" required></textarea>
+
+      <label for="q3">3. Which CSS property changes the color of text?</label>
+      <select name="q3" id="q3" required>
+        <option value="" selected disabled>Choose One ...</option>
+        <option value="font-color">font-color</option>
+        <option value="text-color">text-color</option>
+        <option value="color">color</option>
+        <option value="background-color">background-color</option>
+      </select>
+
+      <label for="q4">4. How many heading levels (h1 through h?) are there in HTML?</label>
+      <input type="number" name="q4" id="q4" min="1" max="10" step="1" placeholder="Enter a whole number" required>
+
+      <button type="submit">Submit Quiz</button>
+
+    </form>
+  </main>
+</body>
+
+</html>
