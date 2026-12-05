@@ -48,19 +48,17 @@
                 <fieldset>
                     <legend>Message Purpose</legend>
                     <div class="radio-group">
-                        <label><input type="radio" name="purpose" value="general" checked> General Inquiry</label>
-                        <label><input type="radio" name="purpose" value="reservation"> Reservation Question</label>
-                        <label><input type="radio" name="purpose" value="suggestion"> Website Suggestion</label>
+                        <label><input type="radio" id="purpose-general" name="purpose" value="general" checked> General Inquiry</label>
+                        <label><input type="radio" id="purpose-reservation" name="purpose" value="reservation"> Reservation Question</label>
+                        <label><input type="radio" id="purpose-suggestion" name="purpose" value="suggestion"> Website Suggestion</label>
                     </div>
                 </fieldset>
 
                 <label for="message" class="full-row">Message</label>
                 <textarea id="message" name="message" rows="5" placeholder="Type your message here" required></textarea>
-
                 <label class="full-row checkbox">
-                    <input type="checkbox" name="newsletter" value="yes"> Please subscribe me to the monthly newsletter
+                    <input type="checkbox" id="newsletter" name="newsletter" value="yes"> Please subscribe me to the monthly newsletter
                 </label>
-
                 <button type="submit">Get in Touch!</button>
             </form>
         </div>
